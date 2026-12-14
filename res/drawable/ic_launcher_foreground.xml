@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Ikon launcher gaya kita: chip kotak lilac border hitam 3px-ish +
+  hard shadow offset, glyph shield garis gaya Lucide di tengahnya.
+  Kanvas adaptive icon 108x108; zona aman tengah 66x66.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- hard shadow -->
+    <path
+        android:pathData="M37,37 h40 a10,10 0 0 1 10,10 v40 a10,10 0 0 1 -10,10 h-40 a10,10 0 0 1 -10,-10 v-40 a10,10 0 0 1 10,-10 z"
+        android:fillColor="#0b0b0f" />
+
+    <!-- wajah chip lilac -->
+    <path
+        android:pathData="M32,32 h40 a10,10 0 0 1 10,10 v40 a10,10 0 0 1 -10,10 h-40 a10,10 0 0 1 -10,-10 v-40 a10,10 0 0 1 10,-10 z"
+        android:fillColor="#c4b5fd"
+        android:strokeColor="#0b0b0f"
+        android:strokeWidth="4" />
+
+    <!-- shield (grid 24 diskala ke kotak 34x34 di tengah chip) -->
+    <group
+        android:translateX="35"
+        android:translateY="35"
+        android:scaleX="1.4167"
+        android:scaleY="1.4167">
+        <path
+            android:pathData="M12,2.8 L19,5.6 L19,11 C19,16 16,19.2 12,21.2 C8,19.2 5,16 5,11 L5,5.6 Z"
+            android:fillColor="#ffffff"
+            android:strokeColor="#0b0b0f"
+            android:strokeWidth="2.3"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+        <path
+            android:pathData="M8.8,11.8 L11,14 L15.4,9.4"
+            android:strokeColor="#0b0b0f"
+            android:strokeWidth="2.3"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+    </group>
+</vector>
