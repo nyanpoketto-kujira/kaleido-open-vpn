@@ -5,9 +5,12 @@ APK VPN Android minimal supaya pemain OverField CN (APK asli
 App ini tidak memodifikasi APK game sama sekali; ia hanya membelokkan
 trafik jaringan dua domain HTTP game lewat VpnService Android.
 
+**Unduh APK siap pakai:** https://kaleido.nyanpo.my.id ·
+**Discord komunitas:** https://discord.gg/wHn74QRYVC
+
 ## Cara pakai
 
-1. Install `out/kaleido-vpn-1.1.apk`.
+1. Unduh APK-nya dari https://kaleido.nyanpo.my.id lalu install.
 2. Buka Kaleido Open VPN, tekan **Nyalakan**, izinkan permintaan VPN.
 3. Buka game OverField, login seperti biasa.
 4. Selesai main: buka Kaleido Open VPN lagi, tekan **Matikan**.
