@@ -1,5 +1,7 @@
 # Kaleido Open VPN (KOV)
 
+**Bahasa Indonesia** · [English](README.en.md)
+
 APK VPN Android minimal supaya pemain OverField CN (APK asli
 `com.Nekootan.kfkj.yuu`) bisa login ke server Kaleido tanpa sing-box/Clash.
 App ini tidak memodifikasi APK game sama sekali; ia hanya membelokkan
