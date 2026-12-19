@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/assets/banner.svg" alt="Kaleido Open VPN" width="100%"></p>
+
 # Kaleido Open VPN (KOV)
 
 **Bahasa Indonesia** · [English](README.en.md)
